@@ -1,0 +1,55 @@
+{
+  "id": "custom_shell_1795743793536",
+  "slug": "custom_shell_1795743793536",
+  "name": "sphere_rings_sphere_rings_wave",
+  "category": "shell",
+  "tags": [
+    "sphere_rings",
+    "sphere_rings_wave"
+  ],
+  "summary": "Custom firework preset based on sphere_rings with sphere_rings_wave.",
+  "composition": {
+    "eventType": "sequence",
+    "shapeType": "sphere_rings",
+    "dynamicsType": "sphere_rings_wave",
+    "color": "#ffaa00",
+    "shellSize": 0.8,
+    "particleCountMultiplier": 1,
+    "starLifeMultiplier": 0.95,
+    "effects": [
+      "strobe"
+    ],
+    "multiNested": false,
+    "stages": [],
+    "secondBurst": {
+      "enabled": true,
+      "childShells": [
+        {
+          "ratio": 0.2,
+          "triggerTiming": 0.5,
+          "distributionMode": "random",
+          "shapeType": "sphere",
+          "dynamicsType": "standard",
+          "color": "#ffd700",
+          "scale": 0.35,
+          "effects": [
+            "strobe"
+          ]
+        }
+      ]
+    },
+    "sound": {
+      "volumeMultiplier": 1,
+      "launch": "",
+      "burst": "",
+      "crackle": ""
+    },
+    "pistil": false,
+    "instantBurst": false,
+    "secondBurstEnabled": true,
+    "cometTrail": "none"
+  },
+  "overrideBuiltinId": null,
+  "isBuiltin": false,
+  "updatedAt": "2026-11-27T01:43:42.352Z"
+}

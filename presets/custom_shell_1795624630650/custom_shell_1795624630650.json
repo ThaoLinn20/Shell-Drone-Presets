@@ -1,0 +1,58 @@
+{
+  "id": "custom_shell_1795624630650",
+  "slug": "custom_shell_1795624630650",
+  "name": "strobe-crysanthemum",
+  "category": "shell",
+  "tags": [
+    "sphere",
+    "standard"
+  ],
+  "summary": "Pháo crysanthemum trắng xóa với strobe liên tục",
+  "composition": {
+    "eventType": "sequence",
+    "shapeType": "sphere",
+    "dynamicsType": "standard",
+    "color": "#ffaa00",
+    "shellSize": 2,
+    "particleCountMultiplier": 1,
+    "starLifeMultiplier": 2,
+    "effects": [],
+    "multiNested": true,
+    "stages": [
+      {
+        "shapeType": "sphere",
+        "dynamicsType": "crysanthemum-trail",
+        "color": "#007aff",
+        "delay": 0.1,
+        "scale": 1,
+        "effects": [
+          "strobe"
+        ]
+      },
+      {
+        "shapeType": "sphere",
+        "dynamicsType": "willow",
+        "color": "#ffffff",
+        "delay": 0,
+        "scale": 0.7,
+        "effects": [
+          "glitter-strobe",
+          "erratic-dart"
+        ]
+      }
+    ],
+    "secondBurst": null,
+    "sound": {
+      "volumeMultiplier": 1,
+      "launch": "",
+      "burst": "",
+      "crackle": ""
+    },
+    "pistil": false,
+    "instantBurst": false,
+    "cometTrail": "normal"
+  },
+  "overrideBuiltinId": null,
+  "isBuiltin": false,
+  "updatedAt": "2026-11-25T16:53:07.016Z"
+}

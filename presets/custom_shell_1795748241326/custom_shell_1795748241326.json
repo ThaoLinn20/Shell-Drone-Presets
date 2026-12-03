@@ -1,0 +1,99 @@
+{
+  "id": "custom_shell_1795748241326",
+  "slug": "custom_shell_1795748241326",
+  "name": "ring-pistil-park",
+  "category": "shell",
+  "tags": [
+    "ring",
+    "pistil",
+    "parky"
+  ],
+  "summary": "Custom firework preset based on sphere with standard.",
+  "composition": {
+    "eventType": "sequence",
+    "shapeType": "sphere",
+    "dynamicsType": "standard",
+    "color": "gold",
+    "shellSize": 2,
+    "particleCountMultiplier": 0.5,
+    "starLifeMultiplier": 2,
+    "effects": [],
+    "multiNested": true,
+    "stages": [
+      {
+        "shapeType": "sparkling-branches",
+        "dynamicsType": "crysanthemum-trail",
+        "color": "#ffd700",
+        "delay": 0,
+        "scale": 0.8,
+        "effects": [
+          {
+            "id": "no-trail_1795716532546_cn8m4",
+            "type": "no-trail",
+            "startRatio": 0,
+            "endRatio": 0.32,
+            "start": 0,
+            "end": 0.42
+          },
+          "slow-burst"
+        ],
+        "cascadeMode": "random-shuffle",
+        "particleCountMultiplier": 0.25,
+        "starLifeMultiplier": 0.65,
+        "slowBurst": true,
+        "slow-burst": true
+      },
+      {
+        "shapeType": "ring",
+        "dynamicsType": "crysanthemum-trail",
+        "color": "#ffd700",
+        "delay": 0,
+        "scale": 0.6,
+        "particleCountMultiplier": 0.25,
+        "starLifeMultiplier": 1,
+        "effects": [
+          {
+            "id": "no-trail_1795748097370_buq93",
+            "type": "no-trail",
+            "startRatio": 0,
+            "endRatio": 0.42,
+            "start": 0,
+            "end": 0.59
+          }
+        ]
+      },
+      {
+        "shapeType": "sphere",
+        "dynamicsType": "galaxy-spin",
+        "color": "#ffd700",
+        "delay": 0,
+        "scale": 0.5,
+        "particleCountMultiplier": 0.25,
+        "starLifeMultiplier": 1,
+        "effects": [
+          "apex-hang",
+          "terminal-flare"
+        ],
+        "apexHang": true,
+        "apex-hang": true,
+        "terminalFlare": true,
+        "terminal-flare": true,
+        "terminalFlareSizeMultiplier": 1,
+        "terminalFlareIntensity": 1
+      }
+    ],
+    "secondBurst": null,
+    "sound": {
+      "volumeMultiplier": 1,
+      "launch": "",
+      "burst": "",
+      "crackle": ""
+    },
+    "pistil": false,
+    "instantBurst": false,
+    "cometTrail": "none"
+  },
+  "overrideBuiltinId": null,
+  "isBuiltin": false,
+  "updatedAt": "2026-11-27T02:58:01.431Z"
+}

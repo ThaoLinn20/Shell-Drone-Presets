@@ -1,0 +1,64 @@
+{
+  "id": "custom_shell_1795623456878",
+  "slug": "custom_shell_1795623456878",
+  "name": "sphere_rings_crysanthemum-trail-2",
+  "category": "shell",
+  "tags": [
+    "sphere_rings",
+    "crysanthemum-trail"
+  ],
+  "summary": "Custom firework preset based on sphere_rings with crysanthemum-trail.",
+  "composition": {
+    "eventType": "sequence",
+    "shapeType": "sphere_rings",
+    "dynamicsType": "crysanthemum-trail",
+    "color": "red",
+    "shellSize": 1.5,
+    "particleCountMultiplier": 1,
+    "starLifeMultiplier": 1.35,
+    "effects": [
+      {
+        "id": "no-trail_ttaqk",
+        "type": "no-trail",
+        "startRatio": 0,
+        "endRatio": 1,
+        "start": 0,
+        "end": 3.1
+      },
+      {
+        "id": "crossette_4yq8i",
+        "type": "crossette",
+        "startRatio": 0.6,
+        "endRatio": 1,
+        "start": 1.86,
+        "end": 3.1
+      },
+      "burst-smoke"
+    ],
+    "multiNested": false,
+    "stages": [],
+    "secondBurst": null,
+    "sound": {
+      "volumeMultiplier": 1,
+      "launch": "",
+      "burst": "",
+      "crackle": ""
+    },
+    "pistil": false,
+    "instantBurst": false,
+    "burstSmoke": true,
+    "burst-smoke": true,
+    "terminalFlare": true,
+    "ringCount": 13,
+    "cascadeRings": 12,
+    "cascadeDuration": 1.3,
+    "cascadeMode": "clockwise",
+    "terminalFlareTriggerRatio": 0.79,
+    "terminalFlareSizeMultiplier": 1.55,
+    "terminalFlareColor": "#ffd700",
+    "cometTrail": "none"
+  },
+  "overrideBuiltinId": null,
+  "isBuiltin": false,
+  "updatedAt": "2026-11-25T16:51:22.069Z"
+}

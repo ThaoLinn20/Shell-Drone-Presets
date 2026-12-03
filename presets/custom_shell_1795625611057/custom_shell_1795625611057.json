@@ -1,0 +1,75 @@
+{
+  "id": "custom_shell_1795625611057",
+  "slug": "custom_shell_1795625611057",
+  "name": "chrysan-electro",
+  "category": "shell",
+  "tags": [
+    "sphere",
+    "standard"
+  ],
+  "summary": "Pháo có hình giống 1 phân tử điện",
+  "composition": {
+    "eventType": "sequence",
+    "shapeType": "sphere",
+    "dynamicsType": "standard",
+    "color": "#ffaa00",
+    "shellSize": 1.4,
+    "particleCountMultiplier": 1,
+    "starLifeMultiplier": 2.2,
+    "effects": [],
+    "multiNested": true,
+    "stages": [
+      {
+        "shapeType": "sphere",
+        "dynamicsType": "crysanthemum-trail",
+        "color": "#ffd700",
+        "delay": 0,
+        "scale": 0.2,
+        "effects": []
+      },
+      {
+        "shapeType": "sphere",
+        "dynamicsType": "snow",
+        "color": "#00e5ff",
+        "delay": 0,
+        "scale": 1,
+        "effects": [
+          "strobe"
+        ]
+      },
+      {
+        "shapeType": "sphere",
+        "dynamicsType": "standard",
+        "color": "#007aff",
+        "delay": 0,
+        "scale": 1.2,
+        "effects": []
+      },
+      {
+        "shapeType": "sphere_rings",
+        "dynamicsType": "double-helix",
+        "color": "#af52de",
+        "delay": 0,
+        "scale": 1.5,
+        "effects": [
+          "crossette",
+          "strobe"
+        ]
+      }
+    ],
+    "secondBurst": null,
+    "sound": {
+      "volumeMultiplier": 1,
+      "launch": "",
+      "burst": "",
+      "crackle": ""
+    },
+    "pistil": false,
+    "instantBurst": false,
+    "nestingMode": "concentric",
+    "cometTrail": "normal"
+  },
+  "overrideBuiltinId": null,
+  "isBuiltin": false,
+  "updatedAt": "2026-11-25T16:54:31.506Z"
+}

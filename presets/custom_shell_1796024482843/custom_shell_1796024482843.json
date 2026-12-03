@@ -1,0 +1,83 @@
+{
+  "id": "custom_shell_1796024482843",
+  "slug": "custom_shell_1796024482843",
+  "name": "sphere_standard_mix_color",
+  "category": "shell",
+  "tags": [
+    "sphere",
+    "standard"
+  ],
+  "summary": "Custom firework preset based on sphere with standard.",
+  "composition": {
+    "eventType": "sequence",
+    "shapeType": "sphere",
+    "dynamicsType": "standard",
+    "color": "gold",
+    "shellSize": 1.4,
+    "particleCountMultiplier": 0.75,
+    "starLifeMultiplier": 1.75,
+    "effects": [],
+    "multiNested": true,
+    "stages": [
+      {
+        "shapeType": "sphere",
+        "dynamicsType": "standard",
+        "color": "gold",
+        "delay": 0,
+        "scale": 0.2,
+        "effects": []
+      },
+      {
+        "shapeType": "sphere",
+        "dynamicsType": "standard",
+        "color": "#007aff",
+        "delay": 0,
+        "scale": 0.6,
+        "effects": []
+      },
+      {
+        "shapeType": "sphere",
+        "dynamicsType": "standard",
+        "color": "#34c759",
+        "delay": 0,
+        "scale": 1.2,
+        "effects": []
+      },
+      {
+        "shapeType": "sphere",
+        "dynamicsType": "standard",
+        "color": "#ff3333",
+        "delay": 0,
+        "scale": 1.6,
+        "effects": []
+      }
+    ],
+    "secondBurst": {
+      "enabled": false,
+      "childShells": [
+        {
+          "ratio": 0.2,
+          "triggerTiming": 0.5,
+          "distributionMode": "random",
+          "shapeType": "sphere",
+          "dynamicsType": "standard",
+          "color": "#ffd700",
+          "scale": 0.2,
+          "effects": []
+        }
+      ]
+    },
+    "sound": {
+      "volumeMultiplier": 1,
+      "launch": "",
+      "burst": "",
+      "crackle": ""
+    },
+    "pistil": false,
+    "instantBurst": false,
+    "cometTrail": "normal"
+  },
+  "overrideBuiltinId": null,
+  "isBuiltin": false,
+  "updatedAt": "2026-11-30T07:41:34.986Z"
+}

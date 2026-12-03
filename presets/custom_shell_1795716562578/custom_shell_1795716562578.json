@@ -1,0 +1,85 @@
+{
+  "id": "custom_shell_1795716562578",
+  "slug": "custom_shell_1795716562578",
+  "name": "sphere_standard",
+  "category": "shell",
+  "tags": [
+    "sphere",
+    "standard"
+  ],
+  "summary": "pháo crysan có nhị trắng ở giưa và 4 tia tỏa ra",
+  "composition": {
+    "eventType": "sequence",
+    "shapeType": "sphere",
+    "dynamicsType": "standard",
+    "color": "gold",
+    "shellSize": 2,
+    "particleCountMultiplier": 0.5,
+    "starLifeMultiplier": 2,
+    "effects": [],
+    "multiNested": true,
+    "stages": [
+      {
+        "shapeType": "sparkling-branches",
+        "dynamicsType": "crysanthemum-trail",
+        "color": "#ffd700",
+        "delay": 0,
+        "scale": 0.9,
+        "effects": [
+          {
+            "id": "no-trail_1795716532546_cn8m4",
+            "type": "no-trail",
+            "startRatio": 0,
+            "endRatio": 0.4,
+            "start": 0,
+            "end": 0.52
+          }
+        ],
+        "cascadeMode": "random-shuffle",
+        "particleCountMultiplier": 0.25,
+        "starLifeMultiplier": 0.65
+      },
+      {
+        "shapeType": "sphere",
+        "dynamicsType": "standard",
+        "color": "#ffffff",
+        "delay": 0,
+        "scale": 0.2,
+        "effects": [
+          {
+            "id": "glitter-strobe_mm1xg",
+            "type": "glitter-strobe",
+            "startRatio": 0.1,
+            "endRatio": 0.5,
+            "start": 0.09,
+            "end": 0.45
+          }
+        ],
+        "particleCountMultiplier": 1.75
+      },
+      {
+        "shapeType": "sphere",
+        "dynamicsType": "standard",
+        "color": "#ffd700",
+        "delay": 0,
+        "scale": 0.6,
+        "particleCountMultiplier": 1,
+        "starLifeMultiplier": 1,
+        "effects": []
+      }
+    ],
+    "secondBurst": null,
+    "sound": {
+      "volumeMultiplier": 1,
+      "launch": "",
+      "burst": "",
+      "crackle": ""
+    },
+    "pistil": false,
+    "instantBurst": false,
+    "cometTrail": "none"
+  },
+  "overrideBuiltinId": null,
+  "isBuiltin": false,
+  "updatedAt": "2026-11-26T18:10:50.142Z"
+}

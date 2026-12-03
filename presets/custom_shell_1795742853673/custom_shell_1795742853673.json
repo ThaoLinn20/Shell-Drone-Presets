@@ -1,0 +1,57 @@
+{
+  "id": "custom_shell_1795742853673",
+  "slug": "custom_shell_1795742853673",
+  "name": "ring_crysanthemum-trail",
+  "category": "shell",
+  "tags": [
+    "ring",
+    "crysanthemum-trail"
+  ],
+  "summary": "Custom firework preset based on ring with crysanthemum-trail.",
+  "composition": {
+    "eventType": "sequence",
+    "shapeType": "ring",
+    "dynamicsType": "crysanthemum-trail",
+    "color": "gold",
+    "shellSize": 1,
+    "particleCountMultiplier": 0.5,
+    "starLifeMultiplier": 1,
+    "effects": [
+      {
+        "id": "no-trail_jbzlm",
+        "type": "no-trail",
+        "startRatio": 0,
+        "endRatio": 0.23,
+        "start": 0,
+        "end": 0.53
+      },
+      "terminal-flare",
+      "cascade-wave",
+      "burst-smoke"
+    ],
+    "multiNested": false,
+    "stages": [],
+    "secondBurst": null,
+    "sound": {
+      "volumeMultiplier": 1,
+      "launch": "",
+      "burst": "",
+      "crackle": ""
+    },
+    "pistil": false,
+    "instantBurst": false,
+    "burstSmoke": true,
+    "burst-smoke": true,
+    "cascadeWave": true,
+    "cascade-wave": true,
+    "terminalFlare": true,
+    "terminal-flare": true,
+    "cascadeMode": "radial-inward",
+    "terminalFlareSizeMultiplier": 1,
+    "terminalFlareColor": "#ffd700",
+    "cometTrail": "none"
+  },
+  "overrideBuiltinId": null,
+  "isBuiltin": false,
+  "updatedAt": "2026-11-27T01:28:15.853Z"
+}

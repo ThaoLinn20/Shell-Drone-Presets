@@ -1,0 +1,36 @@
+{
+  "id": "custom_shell_1795781183391",
+  "slug": "custom_shell_1795781183391",
+  "name": "tesst",
+  "category": "shell",
+  "tags": [
+    "sphere",
+    "crysanthemum-trail"
+  ],
+  "summary": "Custom firework preset based on sphere with crysanthemum-trail.",
+  "composition": {
+    "eventType": "sequence",
+    "shapeType": "sphere",
+    "dynamicsType": "crysanthemum-trail",
+    "color": "#ffaa00",
+    "shellSize": 1,
+    "particleCountMultiplier": 1,
+    "starLifeMultiplier": 1,
+    "effects": [],
+    "multiNested": false,
+    "stages": [],
+    "secondBurst": null,
+    "sound": {
+      "volumeMultiplier": 1,
+      "launch": "",
+      "burst": "",
+      "crackle": ""
+    },
+    "pistil": false,
+    "instantBurst": false,
+    "cometTrail": "normal"
+  },
+  "overrideBuiltinId": null,
+  "isBuiltin": false,
+  "updatedAt": "2026-11-27T12:06:37.403Z"
+}

@@ -1,0 +1,61 @@
+{
+  "id": "custom_shell_1795748354300",
+  "slug": "custom_shell_1795748354300",
+  "name": "bouquet-comet",
+  "category": "comet",
+  "tags": [
+    "sphere",
+    "bouquet-comet"
+  ],
+  "summary": "Custom firework preset based on sphere with bouquet-comet.",
+  "composition": {
+    "eventType": "cometsequence",
+    "shapeType": "sphere",
+    "dynamicsType": "bouquet-comet",
+    "color": "gold",
+    "shellSize": 1,
+    "particleCountMultiplier": 0.5,
+    "starLifeMultiplier": 1,
+    "effects": [
+      {
+        "id": "no-trail_ypaw2",
+        "type": "no-trail",
+        "startRatio": 0.1,
+        "endRatio": 0.5,
+        "start": 0.23,
+        "end": 1.15
+      },
+      {
+        "id": "flow_d6xcm",
+        "type": "flow",
+        "startRatio": 0.1,
+        "endRatio": 0.5,
+        "start": 0.23,
+        "end": 1.15
+      },
+      {
+        "id": "ghost_1795745722182_7o0w8",
+        "type": "ghost",
+        "startRatio": 0.1,
+        "endRatio": 0.5,
+        "start": 0.23,
+        "end": 1.15
+      }
+    ],
+    "multiNested": false,
+    "stages": [],
+    "secondBurst": null,
+    "sound": {
+      "volumeMultiplier": 1,
+      "launch": "",
+      "burst": "",
+      "crackle": ""
+    },
+    "pistil": false,
+    "instantBurst": false,
+    "cometTrail": "normal"
+  },
+  "overrideBuiltinId": null,
+  "isBuiltin": false,
+  "updatedAt": "2026-11-27T02:59:25.984Z"
+}
