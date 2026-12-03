@@ -1,55 +1,178 @@
 {
   "version": "1.0.0",
-  "generatedAt": "2026-12-03T11:12:04.674Z",
+  "generatedAt": "2026-12-03T12:50:40.420Z",
   "mediaBaseUrl": "https://cdn.jsdelivr.net/gh/ThaoLinn20/Shell-Drone-Presets@main/",
   "presets": [
     {
-      "id": "cloud_crimson_heart_strobe",
-      "slug": "cloud_crimson_heart_strobe",
-      "name": "Crimson Heart Strobe",
-      "category": "preset",
+      "id": "custom_shell_1795748354300",
+      "slug": "custom_shell_1795748354300",
+      "name": "bouquet-comet",
+      "category": "comet",
       "tags": [
-        "heart",
-        "red",
-        "strobe"
+        "sphere",
+        "bouquet-comet"
       ],
-      "summary": "Crisp heart contour with synchronized white strobe shimmer",
+      "summary": "Custom firework preset based on sphere with bouquet-comet.",
       "author": "FDShowCommunity",
       "version": "1.0.0",
-      "jsonUrl": "presets/cloud_crimson_heart_strobe/cloud_crimson_heart_strobe.json",
-      "updatedAt": "2026-12-03"
+      "bannerUrl": "presets/custom_shell_1795748354300/custom_shell_1795748354300.jpg",
+      "videoUrl": "presets/custom_shell_1795748354300/custom_shell_1795748354300.webm",
+      "jsonUrl": "presets/custom_shell_1795748354300/custom_shell_1795748354300.json",
+      "updatedAt": "2026-11-27T02:59:25.984Z"
     },
     {
-      "id": "cloud_golden_willow_palm",
-      "slug": "cloud_golden_willow_palm",
-      "name": "Golden Willow Palm",
-      "category": "preset",
+      "id": "custom_shell_1795625611057",
+      "slug": "custom_shell_1795625611057",
+      "name": "chrysan-electro",
+      "category": "shell",
       "tags": [
-        "willow",
-        "gold",
-        "finale"
+        "sphere",
+        "standard"
       ],
-      "summary": "High-altitude golden willow with gentle late-phase drift",
+      "summary": "Pháo có hình giống 1 phân tử điện",
       "author": "FDShowCommunity",
       "version": "1.0.0",
-      "jsonUrl": "presets/cloud_golden_willow_palm/cloud_golden_willow_palm.json",
-      "updatedAt": "2026-12-03"
+      "bannerUrl": "presets/custom_shell_1795625611057/custom_shell_1795625611057.png",
+      "videoUrl": "presets/custom_shell_1795625611057/custom_shell_1795625611057.mp4",
+      "jsonUrl": "presets/custom_shell_1795625611057/custom_shell_1795625611057.json",
+      "updatedAt": "2026-11-25T16:54:31.506Z"
     },
     {
-      "id": "cloud_imperial_cascade_rings",
-      "slug": "cloud_imperial_cascade_rings",
-      "name": "Imperial Cascade Rings",
-      "category": "preset",
+      "id": "custom_shell_1795742853673",
+      "slug": "custom_shell_1795742853673",
+      "name": "ring_crysanthemum-trail",
+      "category": "shell",
       "tags": [
-        "rings",
-        "cascade",
-        "aqua"
+        "ring",
+        "crysanthemum-trail"
       ],
-      "summary": "Five latitude rings sweeping top-down with aqua cascade wave",
+      "summary": "Custom firework preset based on ring with crysanthemum-trail.",
       "author": "FDShowCommunity",
       "version": "1.0.0",
-      "jsonUrl": "presets/cloud_imperial_cascade_rings/cloud_imperial_cascade_rings.json",
-      "updatedAt": "2026-12-03"
+      "bannerUrl": "presets/custom_shell_1795742853673/custom_shell_1795742853673.jpg",
+      "videoUrl": "presets/custom_shell_1795742853673/custom_shell_1795742853673.webm",
+      "jsonUrl": "presets/custom_shell_1795742853673/custom_shell_1795742853673.json",
+      "updatedAt": "2026-11-27T01:28:15.853Z"
+    },
+    {
+      "id": "custom_shell_1795748241326",
+      "slug": "custom_shell_1795748241326",
+      "name": "ring-pistil-park",
+      "category": "shell",
+      "tags": [
+        "ring",
+        "pistil",
+        "parky"
+      ],
+      "summary": "Custom firework preset based on sphere with standard.",
+      "author": "FDShowCommunity",
+      "version": "1.0.0",
+      "bannerUrl": "presets/custom_shell_1795748241326/custom_shell_1795748241326.jpg",
+      "videoUrl": "presets/custom_shell_1795748241326/custom_shell_1795748241326.webm",
+      "jsonUrl": "presets/custom_shell_1795748241326/custom_shell_1795748241326.json",
+      "updatedAt": "2026-11-27T02:58:01.431Z"
+    },
+    {
+      "id": "custom_shell_1795623456878",
+      "slug": "custom_shell_1795623456878",
+      "name": "sphere_rings_crysanthemum-trail-2",
+      "category": "shell",
+      "tags": [
+        "sphere_rings",
+        "crysanthemum-trail"
+      ],
+      "summary": "Custom firework preset based on sphere_rings with crysanthemum-trail.",
+      "author": "FDShowCommunity",
+      "version": "1.0.0",
+      "bannerUrl": "presets/custom_shell_1795623456878/custom_shell_1795623456878.png",
+      "videoUrl": "presets/custom_shell_1795623456878/custom_shell_1795623456878.mp4",
+      "jsonUrl": "presets/custom_shell_1795623456878/custom_shell_1795623456878.json",
+      "updatedAt": "2026-11-25T16:51:22.069Z"
+    },
+    {
+      "id": "custom_shell_1795743793536",
+      "slug": "custom_shell_1795743793536",
+      "name": "sphere_rings_sphere_rings_wave",
+      "category": "shell",
+      "tags": [
+        "sphere_rings",
+        "sphere_rings_wave"
+      ],
+      "summary": "Custom firework preset based on sphere_rings with sphere_rings_wave.",
+      "author": "FDShowCommunity",
+      "version": "1.0.0",
+      "bannerUrl": "presets/custom_shell_1795743793536/custom_shell_1795743793536.jpg",
+      "videoUrl": "presets/custom_shell_1795743793536/custom_shell_1795743793536.webm",
+      "jsonUrl": "presets/custom_shell_1795743793536/custom_shell_1795743793536.json",
+      "updatedAt": "2026-11-27T01:43:42.352Z"
+    },
+    {
+      "id": "custom_shell_1795716562578",
+      "slug": "custom_shell_1795716562578",
+      "name": "sphere_standard",
+      "category": "shell",
+      "tags": [
+        "sphere",
+        "standard"
+      ],
+      "summary": "pháo crysan có nhị trắng ở giưa và 4 tia tỏa ra",
+      "author": "FDShowCommunity",
+      "version": "1.0.0",
+      "bannerUrl": "presets/custom_shell_1795716562578/custom_shell_1795716562578.jpg",
+      "videoUrl": "presets/custom_shell_1795716562578/custom_shell_1795716562578.webm",
+      "jsonUrl": "presets/custom_shell_1795716562578/custom_shell_1795716562578.json",
+      "updatedAt": "2026-11-26T18:10:50.142Z"
+    },
+    {
+      "id": "custom_shell_1796024482843",
+      "slug": "custom_shell_1796024482843",
+      "name": "sphere_standard_mix_color",
+      "category": "shell",
+      "tags": [
+        "sphere",
+        "standard"
+      ],
+      "summary": "Custom firework preset based on sphere with standard.",
+      "author": "FDShowCommunity",
+      "version": "1.0.0",
+      "bannerUrl": "presets/custom_shell_1796024482843/custom_shell_1796024482843.jpg",
+      "videoUrl": "presets/custom_shell_1796024482843/custom_shell_1796024482843.webm",
+      "jsonUrl": "presets/custom_shell_1796024482843/custom_shell_1796024482843.json",
+      "updatedAt": "2026-11-30T07:41:34.986Z"
+    },
+    {
+      "id": "custom_shell_1795624630650",
+      "slug": "custom_shell_1795624630650",
+      "name": "strobe-crysanthemum",
+      "category": "shell",
+      "tags": [
+        "sphere",
+        "standard"
+      ],
+      "summary": "Pháo crysanthemum trắng xóa với strobe liên tục",
+      "author": "FDShowCommunity",
+      "version": "1.0.0",
+      "bannerUrl": "presets/custom_shell_1795624630650/custom_shell_1795624630650.png",
+      "videoUrl": "presets/custom_shell_1795624630650/custom_shell_1795624630650.mp4",
+      "jsonUrl": "presets/custom_shell_1795624630650/custom_shell_1795624630650.json",
+      "updatedAt": "2026-11-25T16:53:07.016Z"
+    },
+    {
+      "id": "custom_shell_1795781183391",
+      "slug": "custom_shell_1795781183391",
+      "name": "tesst",
+      "category": "shell",
+      "tags": [
+        "sphere",
+        "crysanthemum-trail"
+      ],
+      "summary": "Custom firework preset based on sphere with crysanthemum-trail.",
+      "author": "FDShowCommunity",
+      "version": "1.0.0",
+      "bannerUrl": "presets/custom_shell_1795781183391/custom_shell_1795781183391.jpg",
+      "videoUrl": "presets/custom_shell_1795781183391/custom_shell_1795781183391.webm",
+      "jsonUrl": "presets/custom_shell_1795781183391/custom_shell_1795781183391.json",
+      "updatedAt": "2026-11-27T12:06:37.403Z"
     }
   ]
 }
