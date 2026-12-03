@@ -5,7 +5,7 @@ const ROOT_DIR = process.cwd();
 const PRESETS_DIR = path.join(ROOT_DIR, 'presets');
 const CATALOG_PATH = path.join(ROOT_DIR, 'catalog.json');
 
-const MEDIA_BASE_URL = 'https://cdn.jsdelivr.net/gh/ThaoLinn20/Shell-Drone-Presets@main/';
+const MEDIA_BASE_URL = 'https://raw.githubusercontent.com/ThaoLinn20/Shell-Drone-Presets/main/';
 const IMAGE_EXTENSIONS = ['.png', '.jpg', '.jpeg', '.webp'];
 const VIDEO_EXTENSIONS = ['.webm', '.mp4'];
 
