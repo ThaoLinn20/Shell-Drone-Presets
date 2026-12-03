@@ -1,0 +1,10 @@
+{
+  "name": "shell-drone-presets",
+  "version": "1.0.0",
+  "description": "Online firework preset catalog for FDShowStudio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:catalog": "node scripts/build-catalog.mjs"
+  }
+}

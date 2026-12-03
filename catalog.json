@@ -1,0 +1,52 @@
+{
+  "version": "1.0.0",
+  "generatedAt": "2026-12-03T11:06:34.274Z",
+  "mediaBaseUrl": "https://cdn.jsdelivr.net/gh/ThaoLinn20/Shell-Drone-Presets@main/",
+  "presets": [
+    {
+      "id": "cloud_crimson_heart_strobe",
+      "name": "Crimson Heart Strobe",
+      "category": "preset",
+      "tags": [
+        "heart",
+        "red",
+        "strobe"
+      ],
+      "summary": "Crisp heart contour with synchronized white strobe shimmer",
+      "author": "FDShowCommunity",
+      "version": "1.0.0",
+      "jsonUrl": "presets/cloud_crimson_heart_strobe.json",
+      "updatedAt": "2026-12-03"
+    },
+    {
+      "id": "cloud_golden_willow_palm",
+      "name": "Golden Willow Palm",
+      "category": "preset",
+      "tags": [
+        "willow",
+        "gold",
+        "finale"
+      ],
+      "summary": "High-altitude golden willow with gentle late-phase drift",
+      "author": "FDShowCommunity",
+      "version": "1.0.0",
+      "jsonUrl": "presets/cloud_golden_willow_palm.json",
+      "updatedAt": "2026-12-03"
+    },
+    {
+      "id": "cloud_imperial_cascade_rings",
+      "name": "Imperial Cascade Rings",
+      "category": "preset",
+      "tags": [
+        "rings",
+        "cascade",
+        "aqua"
+      ],
+      "summary": "Five latitude rings sweeping top-down with aqua cascade wave",
+      "author": "FDShowCommunity",
+      "version": "1.0.0",
+      "jsonUrl": "presets/cloud_imperial_cascade_rings.json",
+      "updatedAt": "2026-12-03"
+    }
+  ]
+}
