@@ -3,23 +3,49 @@ import path from 'node:path';
 
 const ROOT_DIR = process.cwd();
 const PRESETS_DIR = path.join(ROOT_DIR, 'presets');
-const THUMBS_DIR = path.join(ROOT_DIR, 'thumbs');
-const VIDEOS_DIR = path.join(ROOT_DIR, 'videos');
 const CATALOG_PATH = path.join(ROOT_DIR, 'catalog.json');
 
 const MEDIA_BASE_URL = 'https://cdn.jsdelivr.net/gh/ThaoLinn20/Shell-Drone-Presets@main/';
-const THUMB_EXTS = ['.jpg', '.jpeg', '.png', '.webp'];
-const VIDEO_EXTS = ['.webm', '.mp4'];
+const IMAGE_EXTENSIONS = ['.png', '.jpg', '.jpeg', '.webp'];
+const VIDEO_EXTENSIONS = ['.webm', '.mp4'];
 
-function findAsset(dirPath, slug, exts, urlPrefix) {
-  if (!fs.existsSync(dirPath)) return null;
-  for (const ext of exts) {
-    const candidate = `${slug}${ext}`;
-    if (fs.existsSync(path.join(dirPath, candidate))) {
-      return `${urlPrefix}/${candidate}`;
+function findBundleFiles(bundleDir, slug) {
+  const entries = fs.readdirSync(bundleDir);
+  let jsonFile = null;
+  let bannerFile = null;
+  let videoFile = null;
+
+  // 1. Priority: files matching slug
+  for (const file of entries) {
+    const ext = path.extname(file).toLowerCase();
+    const base = path.basename(file, ext);
+    if (base === slug) {
+      if (ext === '.json' && !jsonFile) jsonFile = file;
+      else if (IMAGE_EXTENSIONS.includes(ext) && !bannerFile) bannerFile = file;
+      else if (VIDEO_EXTENSIONS.includes(ext) && !videoFile) videoFile = file;
     }
   }
-  return null;
+
+  // 2. Fallback: standard names (preset.json, banner.*, preview.*)
+  for (const file of entries) {
+    const ext = path.extname(file).toLowerCase();
+    const base = path.basename(file, ext).toLowerCase();
+    if (!jsonFile && (base === 'preset' || ext === '.json')) {
+      jsonFile = file;
+    }
+    if (!bannerFile && (base === 'banner' || base === 'thumbnail' || IMAGE_EXTENSIONS.includes(ext))) {
+      bannerFile = file;
+    }
+    if (!videoFile && (base === 'preview' || base === 'video' || VIDEO_EXTENSIONS.includes(ext))) {
+      videoFile = file;
+    }
+  }
+
+  return {
+    jsonFile,
+    bannerFile,
+    videoFile
+  };
 }
 
 function buildCatalog() {
@@ -27,32 +53,45 @@ function buildCatalog() {
     fs.mkdirSync(PRESETS_DIR, { recursive: true });
   }
 
-  const files = fs.readdirSync(PRESETS_DIR)
-    .filter((f) => f.endsWith('.json'))
-    .sort();
+  const entries = fs.readdirSync(
+    PRESETS_DIR,
+    { withFileTypes: true }
+  );
 
   const presets = [];
 
-  for (const file of files) {
-    const filePath = path.join(PRESETS_DIR, file);
-    const raw = fs.readFileSync(filePath, 'utf8');
-    const data = JSON.parse(raw);
-    const id = data.id || data.slug || path.basename(file, '.json');
+  for (const entry of entries) {
+    if (!entry.isDirectory()) continue;
 
-    const bannerUrl = findAsset(THUMBS_DIR, id, THUMB_EXTS, 'thumbs') || data.bannerUrl || null;
-    const videoUrl = findAsset(VIDEOS_DIR, id, VIDEO_EXTS, 'videos') || data.videoUrl || null;
+    const slug = entry.name;
+    const bundleDir = path.join(PRESETS_DIR, slug);
+    const {
+      jsonFile,
+      bannerFile,
+      videoFile
+    } = findBundleFiles(bundleDir, slug);
+
+    if (!jsonFile) continue;
+
+    const raw = fs.readFileSync(
+      path.join(bundleDir, jsonFile),
+      'utf8'
+    );
+    const data = JSON.parse(raw);
+    const id = data.id || data.slug || slug;
 
     presets.push({
       id,
+      slug,
       name: data.name || id,
       category: data.category || 'preset',
       tags: Array.isArray(data.tags) ? data.tags : [],
       summary: data.summary || '',
       author: data.author || 'FDShowCommunity',
       version: data.version || '1.0.0',
-      ...(bannerUrl ? { bannerUrl } : {}),
-      ...(videoUrl ? { videoUrl } : {}),
-      jsonUrl: `presets/${file}`,
+      ...(bannerFile ? { bannerUrl: `presets/${slug}/${bannerFile}` } : {}),
+      ...(videoFile ? { videoUrl: `presets/${slug}/${videoFile}` } : {}),
+      jsonUrl: `presets/${slug}/${jsonFile}`,
       updatedAt: data.updatedAt || new Date().toISOString().slice(0, 10)
     });
   }
@@ -72,7 +111,7 @@ function buildCatalog() {
     'utf8'
   );
 
-  console.log(`Built catalog.json with ${presets.length} preset(s).`);
+  console.log(`Built catalog.json with ${presets.length} preset bundle(s).`);
 }
 
 buildCatalog();
